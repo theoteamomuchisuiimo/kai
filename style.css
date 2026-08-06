@@ -1,0 +1,165 @@
+/* Configuración general */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fce4ec; /* Fondo rosado pastel muy claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 10px;
+}
+
+/* Contenedor principal de la tarjeta */
+.card-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(233, 30, 99, 0.15);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Encabezado */
+.header {
+    background-color: #f8bbd0; /* Rosa suave */
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.header h1 {
+    color: #880e4f;
+    font-size: 1.5rem;
+}
+
+/* Textos de introducción */
+.intro-text {
+    background-color: #fdf2f4;
+    padding: 15px;
+    border-radius: 10px;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Bloque con foto + botón */
+.main-card {
+    background-color: #fce4ec;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.photo-placeholder {
+    width: 90px;
+    height: 90px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.photo-placeholder img, 
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.main-card-content p {
+    font-size: 0.9rem;
+    color: #581845;
+}
+
+/* Botón "Abrir" */
+.btn {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    align-self: flex-start;
+}
+
+.btn:hover {
+    background-color: #c2185b;
+    transform: scale(1.05);
+}
+
+/* Sección oculta / interactiva */
+.hidden {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    animation: fadeIn 0.6s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cuadrícula de 3 fotos */
+.photo-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.grid-item {
+    width: 32%;
+    aspect-ratio: 1;
+    background-color: #f8bbd0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Bloques de texto secundarios */
+.card-block {
+    background-color: #fdf2f4;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    color: #4a4a4a;
+    font-size: 0.9rem;
+}
+
+/* Separador estético */
+.divider {
+    text-align: center;
+    color: #f48fb1;
+    letter-spacing: 5px;
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.footer-text {
+    background-color: #f8bbd0;
+    color: #880e4f;
+    font-weight: 500;
+}
